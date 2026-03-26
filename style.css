@@ -1,0 +1,112 @@
+body {
+    
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+        url('https://media.cnn.com/api/v1/images/stellar/prod/200922102010-01-zlatan-ibrahimovic-0921-restricted.jpg?q=w_3000,h_2000,x_0,y_0,c_fill'); 
+    
+    
+    background-size: cover;          
+    background-position: center;     
+    background-repeat: no-repeat;    
+    background-attachment: fixed;    
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    min-height: 100vh; 
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+h1 {
+    color: white; 
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+}
+
+.quote {
+    color: #eee; 
+    font-style: italic;
+    margin-top: 15px;
+    font-size: 1.3rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin-bottom: 60px;
+}
+
+
+.card {
+    background-color: rgba(255, 255, 255, 0.9); 
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border: 1px solid rgba(255,255,255,0.3); 
+}
+
+
+.card img {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    padding: 10px;
+    object-fit: contain;
+    border: 3px solid #eee;
+}
+
+.card h3 {
+    margin: 10px 0 5px 0;
+    color: #222;
+    font-size: 1.4rem;
+}
+
+.card p {
+    margin: 0;
+    color: #555;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+
+.purple-bar {
+    background-color: #d1a3ff;
+    width: 90%;
+    max-width: 900px;
+    padding: 15px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.purple-bar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.purple-bar a:hover {
+    text-decoration: underline;
+}
